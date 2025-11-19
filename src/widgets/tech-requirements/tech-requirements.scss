@@ -1,0 +1,50 @@
+.specification-panel {
+  margin-bottom: 24px;
+}
+
+.specification-panel-title {
+  margin: 0 0 16px 0;
+}
+
+.specification-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.spec-card {
+  .ant-card-body {
+    padding: 16px;
+  }
+
+  .card-title {
+    margin: 0 0 8px 0;
+    font-size: 16px;
+    font-weight: 500;
+  }
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+
+  .card-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    line-height: 2;
+
+    .param-type {
+      color: #4b5563;
+    }
+
+    .value {
+      font-weight: 500;
+    }
+  }
+}
+
+.label {
+  color: #666;
+  font-size: 14px;
+}

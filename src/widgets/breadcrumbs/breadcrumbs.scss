@@ -1,0 +1,23 @@
+.custom-breadcrumbs {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.breadcrumb-text {
+  color: #8c8c8c;
+  transition: color 0.2s ease;
+
+  &.active {
+    color: #1890ff;
+    font-weight: 500;
+  }
+}

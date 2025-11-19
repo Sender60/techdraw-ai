@@ -1,0 +1,11 @@
+export { TurningOperationIcon } from './turning-operation-icon';
+export { MillingOperationIcon } from './milling-operation-icon';
+export { DrillingOperationIcon } from './drilling-operation-icon';
+export { GrindingOperationIcon } from './grinding-operation-icon';
+export { SuccessIcon } from './success-icon';
+export { Logo } from './logo-icon';
+export { MaterialsIcon } from './materials-icon';
+export { HeatTreatmentIcon } from './heat-treatment-icon';
+export { PrecisionIcon } from './precision-icon';
+export { NoticeIcon } from './notice-icon';
+export { FullScreenIcon } from './full-screen-icon';

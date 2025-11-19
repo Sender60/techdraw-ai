@@ -1,0 +1,52 @@
+.analysis-result-card {
+  margin: 16px 0;
+
+  .analysis-result-content {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  .analysis-info {
+    flex: 1;
+
+    .analysis-title {
+      margin: 0;
+    }
+
+    .analysis-details {
+      font-size: 12px;
+    }
+  }
+
+  .analysis-metrics {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    .metric-item {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+
+      .metric-label {
+        font-size: 12px;
+        line-height: 1.5;
+      }
+
+      .metric-value {
+        font-size: 14px;
+
+        &.accuracy-value {
+          color: #10b981;
+        }
+      }
+    }
+
+    .metric-separator {
+      width: 1px;
+      height: 30px;
+      background: #d9d9d9;
+    }
+  }
+}

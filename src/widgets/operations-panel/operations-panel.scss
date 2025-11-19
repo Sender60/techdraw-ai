@@ -1,0 +1,77 @@
+.operations-panel {
+  .operations-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+
+    .separator {
+      color: #d9d9d9;
+    }
+  }
+
+  .operations-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .operation-card {
+    .operation-main {
+      display: flex;
+      gap: 12px;
+    }
+
+    .operation-icon {
+      font-size: 24px;
+      flex-shrink: 0;
+    }
+
+    .operation-info {
+      flex: 1;
+    }
+
+    .operation-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+
+      .operation-name {
+        font-weight: 600;
+      }
+
+      .operation-details {
+        font-size: 12px;
+        color: #595959;
+      }
+
+      .operation-time,
+      .operation-cost,
+      .operation-cost-per-hour {
+        font-weight: 500;
+        font-size: 12px;
+      }
+    }
+
+    .operation-progress {
+      margin: 8px 0;
+    }
+
+    .operation-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .operation-details {
+        font-size: 12px;
+        color: #595959;
+      }
+
+      .stage {
+        font-size: 12px;
+        color: #595959;
+      }
+    }
+  }
+}

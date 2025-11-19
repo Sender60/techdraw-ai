@@ -1,0 +1,50 @@
+.drawing-preview-card {
+  width: 280px;
+  margin-bottom: 24px;
+
+  .drawing-title {
+    margin-top: 0;
+    font-size: 20px;
+  }
+
+  .drawing-image-container {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  .drawing-image-container__expand {
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    cursor: pointer;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+.drawing-metadata {
+  margin-top: 16px;
+}
+
+.metadata-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .metadata-label {
+    color: #4b5563;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+
+  .metadata-value {
+    color: #262626;
+    font-size: 14px;
+    font-weight: 500;
+    text-align: right;
+    flex-shrink: 0;
+  }
+}

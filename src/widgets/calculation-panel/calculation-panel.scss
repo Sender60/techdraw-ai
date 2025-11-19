@@ -1,0 +1,82 @@
+.calculation-layout {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.calculation-panel-title {
+  margin: 0 0 16px 0;
+}
+
+.calculation-blocks {
+  display: grid;
+  gap: 16px;
+
+  .calculation-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .work-type {
+      color: #4b5563;
+    }
+    .price {
+      font-weight: 500;
+    }
+    .total-price {
+      font-weight: 500;
+    }
+  }
+
+  .block-title {
+    margin: 0 0 8px 0;
+  }
+
+  .calculation-divider {
+    margin: 8px 0;
+  }
+}
+
+.calculation-block {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+}
+
+.total-label {
+  font-weight: 500;
+}
+
+.calculation-total-block {
+  background-color: #2563eb0d;
+  border: 1px solid #2563eb33;
+  margin-top: 16px;
+
+  .final-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+
+    .total-label {
+      font-size: 16px;
+    }
+
+    .total-value {
+      font-weight: bold;
+      font-size: 24px;
+      color: #2563eb;
+    }
+  }
+
+  .calculation-notes {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+  }
+
+  .final-label {
+    font-weight: bold;
+    font-size: 18px;
+  }
+}
